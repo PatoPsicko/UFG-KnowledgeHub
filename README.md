@@ -102,6 +102,10 @@ En `mobile/` está la app nativa (Flutter) con inicio de sesión y dos pasos, In
 Biblioteca, Francis con respuesta en vivo y Mi espacio. Usa la misma API que la web.
 Cómo compilarla y conectarla al servidor: [`docs/FASE_4_APP.md`](docs/FASE_4_APP.md).
 
+## Trabajar en la nube
+
+Para programar desde el celular con Claude Code: [`docs/NUBE.md`](docs/NUBE.md).
+
 ## Estructura
 
 ```
